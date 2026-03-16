@@ -1,0 +1,65 @@
+{
+	"info": {
+		"_postman_id": "a000a1ec-98ca-45b9-8630-4dabf48e3da0",
+		"name": "Weather Forecast",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42438584"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8080/weather/12345",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "text/html"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/weather/{{zipCode}}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"weather",
+						"{{zipCode}}"
+					]
+				},
+				"description": "Generated from cURL: curl -H \"Accept: text/html\" \"http://localhost:8080/weather/12345\""
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/weather/12345/additional",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "text/html"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/weather/{{zipCode}}/additional",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"weather",
+						"{{zipCode}}",
+						"additional"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

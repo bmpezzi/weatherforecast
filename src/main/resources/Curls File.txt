@@ -1,0 +1,7 @@
+curl --location 'http://localhost:8080/weather/12345' \
+--header 'Accept: text/html'
+
+
+curl --location 'http://localhost:8080/weather/12345/additional' \
+--header 'Accept: text/html'
+
